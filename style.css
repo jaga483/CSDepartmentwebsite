@@ -1,0 +1,542 @@
+/* GENERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --primary: #082b59;
+  --secondary: #1259a5;
+  --accent: #ff9800;
+  --light: #f4f8ff;
+  --white: #ffffff;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #26364b;
+  background: var(--light);
+}
+
+/* HEADER */
+header {
+  background: white;
+  padding: 15px 7%;
+  border-bottom: 4px solid var(--accent);
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+}
+
+header h2 {
+  color: var(--primary);
+  font-size: 21px;
+}
+
+header h3 {
+  color: #ed8500;
+  margin-top: 5px;
+}
+
+.login-buttons {
+  margin-left: auto;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.login-btn {
+  padding: 11px 20px;
+  border: 2px solid var(--primary);
+  border-radius: 6px;
+  background: white;
+  color: var(--primary);
+  font-weight: bold;
+  cursor: pointer;
+  transition: .3s;
+  white-space: nowrap;
+}
+
+.login-btn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.admin-btn {
+  background: var(--primary);
+  color: white;
+}
+
+.admin-btn:hover {
+  background: var(--accent);
+  color: var(--primary);
+}
+
+/* NAVIGATION */
+nav {
+  background: var(--primary);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 10px #0002;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 15px 20px;
+  transition: .3s;
+}
+
+nav a:hover,
+nav a.active {
+  background: var(--accent);
+  color: var(--primary);
+}
+
+/* HERO */
+.hero {
+  min-height: 500px;
+  background:
+    linear-gradient(rgba(5,30,65,.83), rgba(5,30,65,.83)),
+    url("https://images.unsplash.com/photo-1519389950473-47ba0277781c")
+    center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 40px 20px;
+}
+
+.hero-content {
+  animation: fadeUp 1.2s ease;
+}
+
+.welcome {
+  color: gold;
+  letter-spacing: 6px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin: 15px 0;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--primary);
+  padding: 13px 27px;
+  margin-top: 22px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: .3s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: white;
+  transform: translateY(-4px);
+}
+
+/* COMMON SECTIONS */
+.section {
+  padding: 70px 8%;
+  text-align: center;
+}
+
+.section h2 {
+  color: var(--primary);
+  font-size: 32px;
+}
+
+.underline {
+  width: 80px;
+  height: 4px;
+  background: var(--accent);
+  margin: 12px auto 35px;
+}
+
+/* ABOUT */
+.about {
+  background: white;
+}
+
+.about p {
+  max-width: 950px;
+  margin: 15px auto;
+  text-align: justify;
+  font-size: 17px;
+}
+
+/* STATISTICS */
+.stats {
+  background: var(--primary);
+  color: white;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 40px 6%;
+  gap: 25px;
+  text-align: center;
+}
+
+.stat-box h2 {
+  color: var(--accent);
+  font-size: 34px;
+}
+
+.stat-box p {
+  font-size: 16px;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px #0001;
+  border-bottom: 4px solid var(--accent);
+  transition: .3s;
+  animation: fadeUp .8s ease;
+}
+
+.card:hover {
+  transform: translateY(-9px);
+  box-shadow: 0 10px 25px #0002;
+}
+
+.card h3 {
+  color: var(--primary);
+  margin: 12px 0;
+}
+
+.card-icon {
+  font-size: 38px;
+}
+
+/* FACULTY */
+.faculty {
+  background: #edf4ff;
+}
+
+.faculty-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.faculty-card {
+  background: white;
+  padding: 25px 18px;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px #0001;
+  transition: .3s;
+  animation: fadeUp .8s ease;
+}
+
+.faculty-card:hover {
+  transform: translateY(-8px);
+}
+
+.faculty-card img {
+  width: 125px;
+  height: 125px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--accent);
+  margin-bottom: 15px;
+}
+
+.faculty-card h3 {
+  color: var(--primary);
+}
+
+.faculty-card p {
+  margin: 6px 0;
+}
+
+.faculty-card a {
+  color: #1259a5;
+  text-decoration: none;
+}
+
+/* RESEARCH */
+.research .card {
+  min-height: 180px;
+}
+
+/* NOTICES */
+.notices {
+  background: white;
+}
+
+#searchNotice {
+  width: 80%;
+  max-width: 500px;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.notice-list {
+  max-width: 850px;
+  margin: auto;
+  text-align: left;
+}
+
+.notice-item {
+  background: #f3f7ff;
+  padding: 17px;
+  margin: 12px 0;
+  border-left: 5px solid var(--accent);
+  border-radius: 6px;
+}
+
+.notice-item h3 {
+  color: var(--primary);
+}
+
+.notice-item small {
+  color: #777;
+}
+
+.no-result {
+  text-align: center;
+  padding: 20px;
+}
+
+/* CONTACT */
+.contact {
+  background: #edf4ff;
+}
+
+.contact p {
+  margin: 10px;
+}
+
+/* LOGIN DIALOG */
+.login-modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  background: rgba(0,0,0,.65);
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+}
+
+.login-modal.is-open {
+  display: flex;
+}
+
+.login-box {
+  background: white;
+  width: 100%;
+  max-width: 400px;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 5px 25px #0003;
+  animation: fadeUp .4s ease;
+}
+
+.login-box h2 {
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.login-submit {
+  width: 100%;
+  padding: 13px;
+  margin-top: 15px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-submit:hover {
+  background: var(--accent);
+  color: var(--primary);
+}
+
+.close-login {
+  position: absolute;
+  right: 15px;
+  top: 8px;
+  font-size: 27px;
+  cursor: pointer;
+  color: #555;
+  border: 0;
+  background: transparent;
+}
+
+#loginMessage {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* FOOTER */
+footer {
+  background: var(--primary);
+  color: white;
+  text-align: center;
+  padding: 28px;
+}
+
+/* BACK TO TOP */
+#topButton {
+  display: none;
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: var(--accent);
+  color: var(--primary);
+  border: none;
+  padding: 13px 18px;
+  font-size: 22px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 200;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .faculty-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .header-content {
+    flex-wrap: wrap;
+  }
+
+  .login-buttons {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .header-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  header h2 {
+    font-size: 16px;
+  }
+
+  .login-buttons {
+    margin: 10px auto;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .login-btn {
+    padding: 9px 13px;
+    font-size: 13px;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .hero {
+    min-height: 400px;
+  }
+
+  .cards,
+  .faculty-grid,
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  nav a {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .section {
+    padding: 45px 6%;
+  }
+}

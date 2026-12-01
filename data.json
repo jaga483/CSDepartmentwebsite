@@ -1,0 +1,91 @@
+{
+  "courses": [
+    {
+      "name": "B.Tech",
+      "icon": "🎓",
+      "description": "Computer Science and Engineering"
+    },
+    {
+      "name": "M.Tech",
+      "icon": "💻",
+      "description": "Computer Science and Engineering / Information Technology"
+    },
+    {
+      "name": "MCA",
+      "icon": "📚 💻",
+      "description": "Master of Computer Applications"
+    },
+    {
+      "name": "Ph.D.",
+      "icon": "🔬",
+      "description": "Full-Time Research Programme"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Ranjan Kumar Dash",
+      "designation": "Professor & Head of School",
+      "department": "School of Computer Sciences",
+      "email": "rkdash@outr.ac.in",
+      "image": "rajan.jpeg"
+    },
+    {
+      "name": "Dr. Debasis Gountia",
+      "designation": "Associate Professor",
+      "department": "School of Computer Sciences",
+      "email": "dgountia@outr.ac.in",
+      "image": "debasis.jpeg"
+    },
+    {
+      "name": "Dr. Subasish Mohapatra",
+      "designation": "Assistant Professor",
+      "department": "School of Computer Sciences",
+      "email": "smohapatra@outr.ac.in",
+      "image": "subasish.jpeg"
+    }
+  ],
+  "research": [
+    {
+      "name": "Artificial Intelligence",
+      "icon": "🤖",
+      "description": "Intelligent systems and AI applications."
+    },
+    {
+      "name": "Machine Learning",
+      "icon": "🧠",
+      "description": "Data-driven learning and prediction."
+    },
+    {
+      "name": "Data Science",
+      "icon": "📊",
+      "description": "Data analytics and computational research."
+    },
+    {
+      "name": "Cyber Security",
+      "icon": "🔐",
+      "description": "Secure computing and information systems."
+    }
+  ],
+  "notices": [
+    {
+      "title": "Academic and Examination Activities",
+      "date": "Academic Update",
+      "category": "Academic"
+    },
+    {
+      "title": "Odd Semester Examination Schedule",
+      "date": "Examination Update",
+      "category": "Examination"
+    },
+    {
+      "title": "Student Registration and Academic Updates",
+      "date": "Student Update",
+      "category": "Academic"
+    },
+    {
+      "title": "Department Workshops and Technical Events",
+      "date": "Event Update",
+      "category": "Events"
+    }
+  ]
+}
