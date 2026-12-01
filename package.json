@@ -1,0 +1,14 @@
+
+{
+  "name": "outr-cs-department-website",
+  "version": "1.0.0",
+  "description": "OUTR School of Computer Sciences Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
+
